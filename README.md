@@ -1,5 +1,9 @@
 # Emberwatch — Aerial Firefighting
 
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/q99266/emberwatch-flight/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/q99266/emberwatch-flight/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+
 A complete browser flight game for make.fun's "Make the best flight game" bounty.
 You fly a twin-prop water bomber out of Cinder Base at dusk: launch through the
 amber gates, scoop water at Ash Basin, drop it on the Crown fireline with wind
