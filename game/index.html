@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Emberwatch — Aerial Firefighting</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:#07131c;color:#d9f5ff;font-family:Arial,sans-serif;overflow:hidden}canvas{display:block;width:100vw;height:100vh;background:#091723}#tip{position:fixed;left:14px;bottom:12px;padding:8px 11px;background:#061018cc;border:1px solid #5b9cad;border-radius:4px;font-size:12px;letter-spacing:.3px;color:#b9e5ed;pointer-events:none}
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="tip">Shift fwd · Ctrl back · W/S climb/descend · A/D bank · Z barrel roll · I inverted · SPACE drop · H help</div>
+<script>window.E={};E.canvas=document.getElementById("game");E.ctx=E.canvas.getContext("2d");E.keys={};E.pointer={x:.5,y:.5,down:0};E.shot=new URLSearchParams(location.search).get("shot")||"cover";</script>
+<script src="js/worldData.js"></script>
+<script src="js/flightModel.js"></script>
+<script src="js/weatherFront.js"></script>
+<script src="js/missionChain.js"></script>
+<script src="js/landingGrader.js"></script>
+<script src="js/terrainRenderer.js"></script>
+<script src="js/aircraftRenderer.js"></script>
+<script src="js/hudInstruments.js"></script>
+<script src="js/careerSave.js"></script>
+<script src="js/soundSynth.js"></script>
+<script src="js/gameMain.js"></script>
+</body>
+</html>
